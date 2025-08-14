@@ -1,0 +1,9 @@
+1. Run the 1st_windows file
+2. Make sure that pip is installed in your device
+3. The admin has a specific login id and password 
+4. Admin id: Adminopt
+   Passwd: Adminopt123
+5. The printed ticket will be saved in the images folder 
+'''
+ Hope you like the project, this is basically made as a reference.
+'''
